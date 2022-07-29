@@ -6,7 +6,7 @@ it is not always the best way to learn how to use a library efficiently.
 
 With this user guide, you will be able to master this API in no time.
 
-*[Getting Started](https://github.com/itspinger/DisguiseAPI/wiki/Getting-Started): Start using DisguiseAPI in your applications
+* [Getting Started](https://github.com/itspinger/DisguiseAPI/wiki/Getting-Started): Start using DisguiseAPI in your applications
   * [Skin](https://github.com/itspinger/DisguiseAPI/wiki/SkinsExplained): dive into the skin object and how it's used
   * [Retrieving skins](https://github.com/itspinger/DisguiseAPI/wiki/RetrievingSkinsExplained): different ways to obtain and cache skins, which can then later be used to update the player properties
   * Changing skins: change skins of players easily, with the ability to customize the action
