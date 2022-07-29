@@ -17,6 +17,10 @@ With this user guide, you will be able to master this API in no time.
   * SkullManager: Retrieve skulls from different players
 * [SkinSetter:](https://github.com/itspinger/SkinSetter) a simple example of how a plugin implementing this library should look like
 
+## Contact
+If you have any advice on how I would make this Wiki more readable or better, or if you see a grammar mistake, please let me know by
+contacting me on Discord ``(Pinger#5246)``
+
   
 
 
