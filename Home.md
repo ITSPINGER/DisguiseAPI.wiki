@@ -15,7 +15,7 @@ With this user guide, you will be able to master this API in no time.
   * Arrays: allows for array comparison of different generic types
   * HttpRequest & HttpResponse: Need to retrieve certain information from a URL? We got you.
   * SkullManager: Retrieve skulls from different players
-* SimpleSkinSetter: a simple example of how a plugin implementing this library should look like
+* [SkinSetter:](https://github.com/itspinger/SkinSetter) a simple example of how a plugin implementing this library should look like
 
   
 
