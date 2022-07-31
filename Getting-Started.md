@@ -44,7 +44,7 @@ Every plugin also should check the return value of ``DisguiseAPI#getProvider()``
 <br>
 This class is essential because depending on the server version, a different [``PacketProvider``](https://github.com/itspinger/DisguiseAPI/blob/master/API/src/main/java/net/pinger/disguise/packet/PacketProvider.java) will be set. 
 
-You can find out more about the ``PacketProvider`` class here.
+You can find out more about the ``PacketProvider`` class [here](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/packet/PacketProvider.html).
 <br>
 Example of how one should configure the plugin in the ``onEnable`` method.
 ```java
