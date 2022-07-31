@@ -9,12 +9,7 @@ With this user guide, you will be able to master this API in no time.
 * [Getting Started](https://github.com/itspinger/DisguiseAPI/wiki/Getting-Started): Start using DisguiseAPI in your applications
   * [Skin](https://github.com/itspinger/DisguiseAPI/wiki/SkinsExplained): dive into the skin object and how it's used
   * [Retrieving skins](https://github.com/itspinger/DisguiseAPI/wiki/RetrievingSkinsExplained): different ways to obtain and cache skins, which can then later be used to update the player properties
-  * Changing skins: change skins of players easily, with the ability to customize the action
-* Utilities: a set of utilities to make your experience even more pleasurable
-  * MinecraftServer: allow `cross-version` support with this simple class
-  * Arrays: allows for array comparison of different generic types
-  * HttpRequest & HttpResponse: Need to retrieve certain information from a URL? We got you.
-  * SkullManager: Retrieve skulls from different players
+  * [Changing skins](https://github.com/itspinger/DisguiseAPI/wiki/ChangingSkinsExplained): change skins of players easily, with the ability to customize the action
 * [SkinSetter:](https://github.com/itspinger/SkinSetter) a simple example of how a plugin implementing this library should look like
 
 ## Contact
