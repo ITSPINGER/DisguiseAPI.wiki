@@ -1,4 +1,4 @@
-DisguiseAPI provides multiple ways to retrieve ``Skin`` objects. All of this is done within the ``SkinManager`` class.
+DisguiseAPI provides multiple ways to retrieve [``Skin``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/Skin.html) objects. All of this is done within the [``SkinManager``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/SkinManager.html) class.
 <br>
 More information about skins can be found [here](https://github.com/itspinger/DisguiseAPI/wiki/SkinsExplained)
 
@@ -7,11 +7,11 @@ change the skin of the player, because there would be no reason for the ``Skin``
 
 ### Getting a Skin from an Image
 
-Retrieving a skin from an image can be done by using the ``#getFromImage(String, Consumer<Response<Skin>> response)`` method. If you are unfamiliar with the ``Response<T>`` class, you can read about it here. 
+Retrieving a skin from an image can be done by using the [``#getFromImage(String, Consumer<Response<Skin>> response)``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/SkinManager.html#getFromImage(java.lang.String,java.util.function.Consumer)) method. If you are unfamiliar with the [``Response<T>``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/response/Response.html) class, you can read about it here. 
 <br>
 This method is an asynchronous method that uses the provided image url to make a request to the [``Mineskin``](https://mineskin.org/) service.
 
-Because this method runs asynchronously, we're using a ``Consumer<Response<Skin>>`` to determine the success of the response. The success of the method is determined by the return value of ``Response#success()`` function. If a response to this method is successful, the url will be cached in order to minimize the calls to the  REST API. 
+Because this method runs asynchronously, we're using a ``Consumer<Response<Skin>>`` to determine the success of the response. The success of the method is determined by the return value of [``Response#success()``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/response/Response.html#success()) function. If a response to this method is successful, the url will be cached in order to minimize the calls to the  REST API. 
 
 #### Example of how you can fetch a skin
 ```java
@@ -37,10 +37,10 @@ Other than getting skin from an image, there are other ways you can do that insi
 
 | **Method**                | **Description**                              |
 |---------------------------|----------------------------------------------|
-| ``getFromMojang(String)`` | Returns a skin based on the playerName       |
-| ``getFromMojang(UUID)``   | Returns a skin based on the id of the player |
+| [``getFromMojang(String)``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/SkinManager.html#getFromMojang(java.lang.String)) | Returns a skin based on the playerName       |
+| [``getFromMojang(UUID)``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/SkinManager.html#getFromMojang(java.util.UUID))   | Returns a skin based on the id of the player |
 
-Both of these methods run synchronously, and they throw ``UserNotFoundException`` if the specified user
+Both of these methods run synchronously, and they throw [``UserNotFoundException``](https://itspinger.github.io/DisguiseAPI/net/pinger/disguise/exception/UserNotFoundException.html) if the specified user
 was not found. They ``may`` return null depending on if another error has been thrown, like ``IOException``.
 
 #### Example of how you can fetch these types of skins
